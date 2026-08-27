@@ -1,0 +1,9 @@
+{
+  "name": "utility-helpers",
+  "version": "1.0.0",
+  "description": "Utility helper functions",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint ."
+  }
+}
